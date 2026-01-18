@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - DevOps Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Todo App</h1>
+            <p class="subtitle">DevOps Learning Demo</p>
+        </header>
+
+        <div class="todo-form">
+            <h2>Add New Todo</h2>
+            <form id="todoForm">
+                <input type="text" id="titleInput" placeholder="Todo title..." required>
+                <textarea id="descriptionInput" placeholder="Description (optional)"></textarea>
+                <button type="submit">Add Todo</button>
+            </form>
+        </div>
+
+        <div class="todos-container">
+            <h2>My Todos</h2>
+            <div id="todosList" class="todos-list">
+                <p class="loading">Loading todos...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
